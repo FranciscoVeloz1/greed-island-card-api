@@ -1,0 +1,1478 @@
+[
+  {
+    "id": 1,
+    "number": "000",
+    "name": "Ruler's Blessing\n(Blessing of Ruler)",
+    "rank": "SS-1",
+    "description": "A castle given as a prize for winning the contest, a town with a population of 10,000 included. Its residents will live according to whatever laws and commands you issue.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/ruler_s_blessing__blessing_of_ruler_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 2,
+    "number": "001",
+    "name": "Patch of Forest\n(Area of Dense Forest)",
+    "rank": "SS-3",
+    "description": "The entrance to the giant forest called the \"Mountain God's Garden,\" where many unique endemic species live. They are all tame and friendly.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/patch_of_forest__area_of_dense_forest_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 3,
+    "number": "002",
+    "name": "Plot of Beach\n(Strip of Beach)",
+    "rank": "SS-3",
+    "description": "The entrance to a cave called \"Poseidon's Cavern.\" The cave changes its path at each visit, confusing intruders.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/plot_of_beach__strip_of_beach_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 4,
+    "number": "003",
+    "name": "Pitcher of Eternal Water\n(Pot of Spring Water)",
+    "rank": "A-17",
+    "description": "A jar from which pure, clean water (1440 L per day) continually flows.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/pitcher_of_eternal_water__pot_of_spring_water_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 5,
+    "number": "004",
+    "name": "Skin Care Hot Springs\n(Beautiful Skin Spa)",
+    "rank": "A-15",
+    "description": "A hot spring that cures you of any skin condition. Bathing in it for half an hour daily gives you skin as soft and smooth as a baby's.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/skin_care_hot_springs__beautiful_skin_spa_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 6,
+    "number": "005",
+    "name": "Spirited Away Hollow\n(Cave of Mysterious Disappearance)",
+    "rank": "S-8",
+    "description": "Enter and then exit this hollow, and you will be transported to a desolate location within the country. Circumstances will allow you to return to where you started without spending any money.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/spirited_away_hollow__cave_of_mysterious_disappearance_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 7,
+    "number": "006",
+    "name": "Liquor Spring\n(Fountain of liquor birth)",
+    "rank": "A-15",
+    "description": "Draw some of this spring's water; one hour later, it will become a random alcoholic drink of exquisite taste and extraordinary quality.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/liquor_spring__fountain_of_liquor_birth_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 8,
+    "number": "007",
+    "name": "Pregnancy Stones\n(Stones of the Pregnant)",
+    "rank": "S-10",
+    "description": "Carry a stone (weighing 7 lb. each) for one month, and you will get pregnant, even if you're male. You may choose the sex of the baby by the female or male stone.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/pregnancy_stones__stones_of_the_pregnant_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 9,
+    "number": "008",
+    "name": "Mystery Pond\n(Mysterious Pond)",
+    "rank": "S-10",
+    "description": "Release one fish into this pond, and there will be one more fish of that type the next day. You can keep any combination of fish in this pond, even saltwater, and freshwater fish together!",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/mystery_pond__mysterious_pond_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 10,
+    "number": "009",
+    "name": "Tree of Plenty\n(Tree of Good Harvest)",
+    "rank": "S-10",
+    "description": "A tree that bears all sorts of fruit. No matter how much you harvest, it will be full again the next day. The type and number of fruit are random.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/tree_of_plenty__tree_of_good_harvest_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 11,
+    "number": "010",
+    "name": "Golden Guidebook",
+    "rank": "A-20",
+    "description": "A travel guide that lists where and when you can meet people of the opposite sex who are your type.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/golden_guidebook.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 12,
+    "number": "011",
+    "name": "Golden Scales\n(Golden Balance)",
+    "rank": "B-30",
+    "description": "When faced with a two-option choice, these scales will tell you which is better for your future.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/golden_scales__golden_balance_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 13,
+    "number": "012",
+    "name": "Golden Dictionary",
+    "rank": "S-10",
+    "description": "Each day you will find a word glowing gold. You should learn those words because they will come in handy the next day.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/golden_dictionary.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 14,
+    "number": "013",
+    "name": "Luck Bankbook\n(Good Luck Passbook)",
+    "rank": "A-20",
+    "description": "Refrain from using the little things of good luck in your daily life; you can accumulate and convert them into cash.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/luck_bankbook__good_luck_passbook_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 15,
+    "number": "014",
+    "name": "Connection Severing Scissors\n(Edge-Cutting Scissors)",
+    "rank": "B-22",
+    "description": "Cut a picture of someone you don't want to see with these scissors, and you will never see them again. Caution: It will affect everyone in the picture (except yourself).",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/connection_severing_scissors__edge_cutting_scissors_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 16,
+    "number": "015",
+    "name": "Fickle Genie\n(Whimsical Majin)",
+    "rank": "S-10",
+    "description": "This genie will grant you three wishes, but you need to suggest 1000 potential, significantly different wishes and he will choose three from among them. (No cheating by asking for different increments of money.)",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fickle_genie__whimsical_majin_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 17,
+    "number": "016",
+    "name": "Fairy King's Advice\n(Advice King Fairy)",
+    "rank": "S-6",
+    "description": "The Fairy King offers you gently, apt advice on what you lack or what you should fix. The annoying thing is he appears when he wants to.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fairy_king_s_advice__advice_king_fairy_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 18,
+    "number": "017",
+    "name": "Angel's Breath",
+    "rank": "SS-3",
+    "description": "She cures one person of all wounds and ills, restoring them to perfect health. She will only appear once.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/angel_s_breath.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 19,
+    "number": "018",
+    "name": "Imp's Wink\n(Wink of this Devil)",
+    "rank": "A-18",
+    "description": "You will experience the most amazing ecstasy when she winks at you. She can appear multiple times. Be warned, it can get addictive.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/imp_s_wink__wink_of_this_devil_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 20,
+    "number": "019",
+    "name": "Poltergeist Pillow\n(Spirits of the Dead Pillow)",
+    "rank": "A-13",
+    "description": "Sleep on this pillow, and your astral form will be able to wander at will, but you will turn into a real ghost if you do not return to your body within 24 hours.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/poltergeist_pillow__spirits_of_the_dead_pillow_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 21,
+    "number": "020",
+    "name": "Mood Clock\n(Mind Spirit Meter)",
+    "rank": "B-30",
+    "description": "This clock sets your current state of mind. Turn it to noon, and you will maintain perfect serenity. Thus you can adjust your emotions according to the situation.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/mood_clock__mind_spirit_meter_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 22,
+    "number": "021",
+    "name": "X-Ray Goggles\n(Skeleton Spectacles)",
+    "rank": "B-27",
+    "description": "You can see through things. An adjustment dial allows you to set the x-ray depth. The only thing it cannot see through is a pack of spell cards from Masadora.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/x_ray_goggles__skeleton_spectacles_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 23,
+    "number": "022",
+    "name": "Toraemon",
+    "rank": "A-22",
+    "description": "A beast on the verge of extinction has a habit of stuffing things in its 4-D pocket. You never know what kind of treasures it could have picked up.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/toraemon.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 24,
+    "number": "023",
+    "name": "Tome of a Thousand Tales\n(Ad-lib Book)",
+    "rank": "B-30",
+    "description": "A book that shows you a different story each time you open it. Use the special included bookmark if you want to stay on the same story when you put it down.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/tome_of_a_thousand_tales__ad_lib_book_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 25,
+    "number": "024",
+    "name": "Hypothetical T.V.\n(TV Moshimo)",
+    "rank": "A-20",
+    "description": "Input a hypothetical situation with the included remote, and this TV will show you a 30-hour documentary of the possibilities. You are also able to record.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/hypothetical_t_v___tv_moshimo_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 26,
+    "number": "025",
+    "name": "Risky Dice\n(Risky Die)",
+    "rank": "B-30",
+    "description": "A twenty-sided die with one skull face and 19-star faces. When you roll a star, great things happen, but rolling the skull will be bad enough to cancel out all the previous great events.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/risky_dice__risky_die_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 27,
+    "number": "026",
+    "name": "Night Shift Dwarves\n(Seven Working Dwarves)",
+    "rank": "A-20",
+    "description": "They can do any work you can, and they will work as long as you are asleep. They cannot do anything beyond your abilities.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/night_shift_dwarves__seven_working_dwarves_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 28,
+    "number": "027",
+    "name": "Book of V.I.P Passes\n(Face Path Tickets)",
+    "rank": "B-25",
+    "description": "You can go anywhere with these passes. Book of 1000.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/book_of_v_i_p_passes__face_path_tickets_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 29,
+    "number": "028",
+    "name": "Capricious Remote",
+    "rank": "B-27",
+    "description": "A remote control to manipulate ten emotions someone feels toward someone else, on an intensity scale of 1-10. (You cannot control how people feel toward you.)",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/capricious_remote.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 30,
+    "number": "029",
+    "name": "Pre-Order Vouchers\n(Forced Reservation Tickets)",
+    "rank": "A-20",
+    "description": "Write the name of any commercially available product on a voucher, and you'll be guaranteed to get it regardless of its scarcity (You still have to pay). A book of 1000.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/pre_order_vouchers__forced_reservation_tickets_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 31,
+    "number": "030",
+    "name": "Favor Cushion\n(Connection Cushion)",
+    "rank": "B-21",
+    "description": "Seat someone on this cushion, and he will do one thing for you, so long as it is within his capabilities.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/favor_cushion__connection_cushion_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 32,
+    "number": "031",
+    "name": "Double Postcard to the Dead\n(Return Postcard to the Dead)",
+    "rank": "S-13",
+    "description": "Address and mail this return postage-paid postcard to a deceased person, and you will get a reply the next day. A book of 1000.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/double_postcard_to_the_dead__return_postcard_to_the_dead_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 33,
+    "number": "032",
+    "name": "Parrot Candy",
+    "rank": "B-30",
+    "description": "Sucking on this candy enables you to produce any voice. The effect lasts until you next ingest something. A set of 10 packs, 50 candies per pack.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/parrot_candy.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 34,
+    "number": "033",
+    "name": "Hormone Cookies\n(Cookie Hormones)",
+    "rank": "S-13",
+    "description": "After eating this candy, your sex will temporarily change for 24 hours. A set of 10 boxes; 20 cookies per box.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/hormone_cookies__cookie_hormones_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 35,
+    "number": "034",
+    "name": "Universal Survey\n(Anything Questionnaire)",
+    "rank": "B-30",
+    "description": "Write various questions about yourself and give them to someone, and he will answer all questions honestly. Reusable.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/universal_survey__anything_questionnaire_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 36,
+    "number": "035",
+    "name": "Chameleon Cat",
+    "rank": "S-6",
+    "description": "An endangered species. Once tamed, it can transform into any animal. However, its mass remains constant, so it will be a tiny elephant or a large hamster, for example.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/chameleon_cat.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 37,
+    "number": "036",
+    "name": "Recycling Room\n(The Recycle Room)",
+    "rank": "S-10",
+    "description": "Put something broken in this room, and it will be repaired as good as new 24 hours later. The door must not be opened until the time is up.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/recycling_room__the_recycle_room_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 38,
+    "number": "037",
+    "name": "Fledgling Athlete\n(Egg of Superb Athlete)",
+    "rank": "B-30",
+    "description": "Warm this magic egg in your hand for three hours a day for one to ten years, and you will become a top athlete when it hatches. The stronger your desire during incubation, the sooner it will hatch.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fledgling_athlete__egg_of_superb_athlete_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 39,
+    "number": "038",
+    "name": "Fledgling Artist\n(Egg of Superb Artist)",
+    "rank": "B-30",
+    "description": "Warm this magic egg in your hand for three hours a day for one to ten years, and you will become a top artist when it hatches. The stronger your desire during incubation, the sooner it will hatch.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fledgling_artist__egg_of_superb_artist_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 40,
+    "number": "039",
+    "name": "Fledgling Politician\n(Egg of Big-Shot Politician)",
+    "rank": "B-30",
+    "description": "Warm this magic egg in your hand for three hours a day for one to ten years, and you will become a top politician when it hatches. The stronger your desire during incubation, the sooner it will hatch.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fledgling_politician__egg_of_big_shot_politician_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 41,
+    "number": "040",
+    "name": "Fledgling Musician\n(Egg of Superb Musician)",
+    "rank": "B-30",
+    "description": "Warm this magic egg in your hand for three hours a day for one to ten years, and you will become a top musician when it hatches. The stronger your desire during incubation, the sooner it will hatch.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fledgling_musician__egg_of_superb_musician_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 42,
+    "number": "041",
+    "name": "Fledgling Pilot\n(Egg of Superb Pilot)",
+    "rank": "B-30",
+    "description": "Warm this magic egg in your hand for three hours a day for one to ten years, and you will become a top pilot when it hatches. The stronger your desire during incubation, the sooner it will hatch.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fledgling_pilot__egg_of_superb_pilot_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 43,
+    "number": "042",
+    "name": "Fledgling Novelist\n(Egg of Superb Writing)",
+    "rank": "B-30",
+    "description": "Warm this magic egg in your hand for three hours a day for one to ten years, and you will become a top novelist when it hatches. The stronger your desire during incubation, the sooner it will hatch.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fledgling_novelist__egg_of_superb_writing_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 44,
+    "number": "043",
+    "name": "Fledgling Gambler\n(Egg of Major Gambler)",
+    "rank": "B-30",
+    "description": "Warm this magic egg in your hand for three hours a day for one to ten years, and you will become a top gambler when it hatches. The stronger your desire during incubation, the sooner it will hatch.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fledgling_gambler__egg_of_major_gambler_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 45,
+    "number": "044",
+    "name": "Fledgling Actor",
+    "rank": "B-30",
+    "description": "Warm this magic egg in your hand for three hours a day for one to ten years, and you will become a top actor when it hatches. The stronger your desire during incubation, the sooner it will hatch.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fledgling_actor.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 46,
+    "number": "045",
+    "name": "Fledgling CEO",
+    "rank": "B-30",
+    "description": "Warm this magic egg in your hand for three hours a day for one to ten years, and you will become a top CEO when it hatches. The stronger your desire during incubation, the sooner it will hatch.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fledgling_ceo.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 47,
+    "number": "046",
+    "name": "Gold Dust Girl",
+    "rank": "A-13",
+    "description": "A girl who sheds gold dust from her body—500g of gold can be harvested from her daily bath. Very shy, she rarely leaves the house.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/gold_dust_girl.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 48,
+    "number": "047",
+    "name": "Sleeping Girl",
+    "rank": "A-11",
+    "description": "A girl who sleeps in your stead. You can be active for 24 hours without sleeping while she sleeps for you.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/sleeping_girl.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 49,
+    "number": "048",
+    "name": "Aromatherapy Girl",
+    "rank": "A-15",
+    "description": "A girl who emits the most comfortable aroma for you. While she's by your side, you will be free of stress.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/aromatherapy_girl.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 50,
+    "number": "049",
+    "name": "Miniature Mermaid",
+    "rank": "A-23",
+    "description": "A mermaid small enough to fit in your hand. A comfortable living environment puts her in a good mood, and she will sing with her beautiful voice.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/miniature_mermaid.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 51,
+    "number": "050",
+    "name": "Miniature Dino",
+    "rank": "A-11",
+    "description": "A dinosaur small enough to fit in your hand. This creature produces a different species of tiny dinosaur with each new generation.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/miniature_dino.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 52,
+    "number": "051",
+    "name": "Miniature Dragon",
+    "rank": "S-10",
+    "description": "A dragon small enough to fit in your hand. It will obey your commands and eventually learn to talk if raised with love.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/miniature_dragon.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 53,
+    "number": "052",
+    "name": "Pearl Locusts",
+    "rank": "B-30",
+    "description": "Each of these locusts has a pearl in its abdomen. An outbreak occurs once every dozen years or so.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/pearl_locusts.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 54,
+    "number": "053",
+    "name": "King White Stag Beetle",
+    "rank": "A-30",
+    "description": "It uses special pheromones to lure other insects to build a huge colony. It leaves the colony once a day for an evening stroll.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/king_white_stag_beetle.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 55,
+    "number": "054",
+    "name": "Millennium Butterfly",
+    "rank": "A-25",
+    "description": "A legendary insect named after the fact that the family of anyone who captures it will prosper for generations.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/millennium_butterfly.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 56,
+    "number": "055",
+    "name": "Revenge Shop",
+    "rank": "A-20",
+    "description": "Report your grudges to the manager, and he will retaliate for you in proportion to your grievance. Pay extra to request a more severe retaliation.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/revenge_shop.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 57,
+    "number": "056",
+    "name": "Perfect Memory Studio",
+    "rank": "B-25",
+    "description": "Specify a time and date to get a picture of yourself in the past. You may also request a sequence of photographs.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/perfect_memory_studio.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 58,
+    "number": "057",
+    "name": "Hideout Realtor",
+    "rank": "A-11",
+    "description": "The agent will build a secret room just for you at your chosen place. However, you must not tell anyone about it or bring anybody to it.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/hideout_realtor.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 59,
+    "number": "058",
+    "name": "Secrets Video Rental",
+    "rank": "A-13",
+    "description": "Rent videos of other peoples secrets. You must not show the video or discuss its contents with anyone.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/secrets_video_rental.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 60,
+    "number": "059",
+    "name": "Instant Foreign Language School",
+    "rank": "A-20",
+    "description": "Spend time studying a language at this school, and you will accrue time on a timer (included). While the timer is activated and counting down, you will be fluent.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/instant_foreign_language_school.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 61,
+    "number": "060",
+    "name": "Long Lost Delivery",
+    "rank": "B-30",
+    "description": "Call the number and describe the item you lost, which will be delivered to you the next day. It must be lost for longer than a month.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/long_lost_delivery.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 62,
+    "number": "061",
+    "name": "Vending Check-Up",
+    "rank": "A-20",
+    "description": "A full-body medical scan for just 500. However, the only results are \"All Clear\" or \"Anomaly Detected,\" in which case it is recommended you see a doctor.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/vending_check_up.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 63,
+    "number": "062",
+    "name": "Club \"You Rule\"",
+    "rank": "B-20",
+    "description": "Everyone in the club will do your bidding while you are there. However, one hour in the club equals a day outside.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/club__you_rule_.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 64,
+    "number": "063",
+    "name": "Virtual Restaurant",
+    "rank": "B-30",
+    "description": "You can order any food you want. You will feel full, but it is only an illusion. You will be given a multivitamin as you leave.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/virtual_restaurant.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 65,
+    "number": "064",
+    "name": "Witch's Love Potion",
+    "rank": "B-30",
+    "description": "Kiss a pill and have your intended drink it, and he or she will fall in love with you. One pill lasts one week; one vial contains 500 pills.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/witch_s_love_potion.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 66,
+    "number": "065",
+    "name": "Witch's Rejuvenation Potion",
+    "rank": "S-10",
+    "description": "Each pill makes you physically younger by one year. You will retain all knowledge and memories. Beware, as you will die if you take more than your age. One vial contains 100 pills.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/witch_s_rejuvenation_potion.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 67,
+    "number": "066",
+    "name": "Witch's Diet Pills",
+    "rank": "B-28",
+    "description": "Each pill makes you lose one kg. One vial contains 200 pills. Beware, as you will die if you take more than you weigh.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/witch_s_diet_pills.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 68,
+    "number": "067",
+    "name": "Doyen's Growth Pills",
+    "rank": "B-30",
+    "description": "Each pill makes you grow one cm taller. One vial contains 100 pills. Not recommended for people under 20 years of age.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/doyen_s_growth_pills.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 69,
+    "number": "068",
+    "name": "Doyen's Virility Pills",
+    "rank": "A-20",
+    "description": "A certain part of your anatomy will get very frisky. Both endurance and frequency are enhanced. One vial contains 500 pills.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/doyen_s_virility_pills.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 70,
+    "number": "069",
+    "name": "Doyen's Hair Restorer",
+    "rank": "B-30",
+    "description": "Luxurious hair will grow wherever it is applied. Use gloves or hair will grow on fingers and palms. One vial contains 200 ml (enough to cover ten heads).",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/doyen_s_hair_restorer.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 71,
+    "number": "070",
+    "name": "Mad Scientist's Steroids",
+    "rank": "A-16",
+    "description": "Get all the muscles you want without exercise. You must drink a liter a day for a week, and it tastes horrible. A seven-box set, with ten one-L bottles per box.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/mad_scientist_s_steroids.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 72,
+    "number": "071",
+    "name": "Mad Scientist's Pheromones",
+    "rank": "A-20",
+    "description": "Spray on your body to attract the opposite sex. However, you cannot adjust the strength of its effect, so be careful as it may cause a proliferation of stalkers.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/mad_scientist_s_pheromones.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 73,
+    "number": "072",
+    "name": "Mad Scientist's Plastic Surgery",
+    "rank": "A-15",
+    "description": "Scan a picture of the face you want, and you will have an exact likeness. Each surgery carries a 5% chance of failure, and a 1% chance the machine itself will break.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/mad_scientist_s_plastic_surgery.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 74,
+    "number": "073",
+    "name": "Night Jade",
+    "rank": "A-15",
+    "description": "A jewel \"blessed\" by the Devil. When danger is about to befall its owner, it will deflect it to someone else.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/night_jade.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 75,
+    "number": "074",
+    "name": "Sage's Aquamarine",
+    "rank": "A-11",
+    "description": "Its owner will have many intelligent friends and keep those friendships for their entire lives.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/sage_s_aquamarine.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 76,
+    "number": "075",
+    "name": "Wild Luck Alexandrite",
+    "rank": "A-20",
+    "description": "Its owner will get to have once-in-a-lifetime experiences, though you cannot choose whether they're for better or for worse...",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/wild_luck_alexandrite.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 77,
+    "number": "076",
+    "name": "Roaming Ruby",
+    "rank": "B-30",
+    "description": "The owner of this ruby will gain immense wealth, but will never be able to remain in the same place for more than a week.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/roaming_ruby.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 78,
+    "number": "077",
+    "name": "Beauty Magnet Emerald",
+    "rank": "S-10",
+    "description": "Specialists offering beauty services flock to its owner, who will shine with unrecognized beauty.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/beauty_magnet_emerald.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 79,
+    "number": "078",
+    "name": "Lonely Sapphire",
+    "rank": "B-30",
+    "description": "The owner of this sapphire will acquire vast wealth, but in exchange, will spend a lifetime alone, forsaken by friends, family, and significant others.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/lonely_sapphire.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 80,
+    "number": "079",
+    "name": "Rainbow Diamond",
+    "rank": "A-20",
+    "description": "A diamond that shines in a rainbow of colors. Propose with this diamond, and she is guaranteed to say \"yes.\"",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/rainbow_diamond.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 81,
+    "number": "080",
+    "name": "Levitation Stone",
+    "rank": "S-7",
+    "description": "A stone about one carat in size that levitates. It can levitate one person, and receives energy from sunlight.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/levitation_stone.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 82,
+    "number": "081",
+    "name": "Blue Planet",
+    "rank": "SS-5",
+    "description": "A unique blue jewel. Its composition does not correspond to any known mineral, so it was given this name to mean \"a gift from space.\"",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/blue_planet.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 83,
+    "number": "082",
+    "name": "Staff of Judgment",
+    "rank": "A-15",
+    "description": "Raise this staff in the air while calling out the name of someone you want to punish, and calamity will befall the one of you who has committed more bad deeds, the target or yourself.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/staff_of_judgment.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 84,
+    "number": "083",
+    "name": "Sword of Truth",
+    "rank": "B-22",
+    "description": "Splits in two anything and anyone deceitful. In trials, it's a criminal's worst nightmare. The sword will shatter when used to cut something true, but will regenerate if stored in its scabbard for one day.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/sword_of_truth.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 85,
+    "number": "084",
+    "name": "Paladin's Necklace",
+    "rank": "D-60",
+    "description": "A player wearing this will reflect curses cast upon him, and be able to undo curses placed on cards he touches.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/paladin_s_necklace.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 86,
+    "number": "085",
+    "name": "Scapegoat/Sacrifice Armor",
+    "rank": "S-8",
+    "description": "Renders ineffective any attack by a weapon reverted from a card. Beware, as it will randomly break sometime within the first 100 attacks.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/scapegoat_sacrifice_armor.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 87,
+    "number": "086",
+    "name": "Quiver of Frustration",
+    "rank": "A-11",
+    "description": "You can cast as many \"Leaves\" as you have arrows. It comes with 10 arrows, and one will be used each time you cast \"Leave.\"",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/quiver_of_frustration.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 88,
+    "number": "087",
+    "name": "Shield of Faith",
+    "rank": "S-15",
+    "description": "The spells \"Relegate,\" \"Return,\" \"Drift,\" and \"Collision\" will be rendered ineffective within a radius of 20 M of the player armed with this shield.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/shield_of_faith.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 89,
+    "number": "088",
+    "name": "Eternal Hammer",
+    "rank": "A-15",
+    "description": "Anyone hit with this hammer will be afflicted with one random attack spell, and cannot defend him or herself with a defensive spell. However, it will not work on someone using \"Fortress\" or Paladin's Necklace.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/eternal_hammer.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 90,
+    "number": "089",
+    "name": "Tax Collector's Gauntlet",
+    "rank": "A-20",
+    "description": "Grants you the ability to cast \"Levy.\" However, it will destroy one random specified slot card from your binder every time. (You cannot cast it if your specified slots are empty.)",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/tax_collector_s_gauntlet.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 91,
+    "number": "090",
+    "name": "Memory Helmet",
+    "rank": "A-20",
+    "description": "You will never forget things you see or hear while wearing this helmet. Unfortunately, it's extremely large and heavy.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/memory_helmet.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 92,
+    "number": "091",
+    "name": "Plastic King",
+    "rank": "A-20",
+    "description": "Recombine the parts of this 1:1 scale model kit to build any kind of vehicle. Fully functional, fuel not included.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/plastic_king.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 93,
+    "number": "092",
+    "name": "Swap Ticket",
+    "rank": "S-7",
+    "description": "Rip the ticket and give it to someone you want to switch with, and you can live his life for 24 hours. Book of 1000.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/swap_ticket.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 94,
+    "number": "093",
+    "name": "Book of Life",
+    "rank": "B-28",
+    "description": "An encyclopedia of everyone who's been in your life since your birth, with records of conversations and memorable incidents. It may end up being tens of thousands of pages long.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/book_of_life.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 95,
+    "number": "094",
+    "name": "Bandit's Blade",
+    "rank": "S-10",
+    "description": "A successful attack with this weapon will cast \"Mug\", \"Pickpocket\", or \"Thief\" on the target. Not effective on someone using \"Fortress\" or \"Paladin's Necklace\".",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/bandit_s_blade.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 96,
+    "number": "095",
+    "name": "Secret Cape",
+    "rank": "A-20",
+    "description": "You will be under the effect of \"Blackout Curtain\" while wearing this cape.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/secret_cape.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 97,
+    "number": "096",
+    "name": "Clairvoyant Snake",
+    "rank": "A-12",
+    "description": "Feed it a card Rank C or above, and it will spit up a \"Clairvoyance.\"",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/clairvoyant_snake.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 98,
+    "number": "097",
+    "name": "3-D Camera",
+    "rank": "A-20",
+    "description": "Pictures taken with this will be developed as 3-D objects, with all textures reproduced. Make enlargements as needed.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/3_d_camera.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 99,
+    "number": "098",
+    "name": "Silver Dog",
+    "rank": "S-8",
+    "description": "An endangered species with silver fur. Mix 5g of gold into its food daily, and it will excrete one kg of solid silver feces.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/silver_dog.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 100,
+    "number": "099",
+    "name": "Panda Maid",
+    "rank": "S-6",
+    "description": "An endangered species. Very neat and loves to cook, each has a hobby such as sewing or gardening. They are excellent at taking care of human children.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/panda_maid.jpg",
+    "category": "Specified Slot Cards"
+  },
+  {
+    "id": 101,
+    "number": "100",
+    "name": "Map of the Island 'empty'",
+    "rank": "G-400",
+    "description": "A map of the island. No towns or markers are currently shown. The user will automatically fill these in on their travels.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/map_of_the_island__empty_.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 102,
+    "number": "101",
+    "name": "Map of the Island 'detailed'",
+    "rank": "D-70",
+    "description": "A detailed map of the island, with all towns and markers already shown.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/map_of_the_island__detailed_.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 103,
+    "number": "102",
+    "name": "Voucher",
+    "rank": "SS-150",
+    "description": "A special voucher which transforms into the card Angel's Breath once one becomes available.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/voucher.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 104,
+    "number": "110",
+    "name": "Ruler's Invitation",
+    "rank": "SS-1",
+    "description": "A letter which extends a warm invitation to visit the game's capital city, Limeiro. A visit to this city's castle is also included.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/ruler_s_invitation.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 105,
+    "number": "163",
+    "name": "Sick Villagers",
+    "rank": "F-150",
+    "description": "These villagers are very sick.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/sick_villagers.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 106,
+    "number": "263",
+    "name": "Healthy Villagers",
+    "rank": "C-50",
+    "description": "These villagers are as healthy as can be!",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/healthy_villagers.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 107,
+    "number": "266",
+    "name": "Transport Ticket",
+    "rank": "B-150",
+    "description": "A ticket that allows the bearer to use a safe passage out of the game.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/transport_ticket.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 108,
+    "number": "572",
+    "name": "Giant Cyclops",
+    "rank": "G-333",
+    "description": "These one-eyed giants are the largest of all Cyclops. They travel in small groups and attack anything within their territory.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/giant_cyclops.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 109,
+    "number": "585",
+    "name": "Bubble Horse",
+    "rank": "C-50",
+    "description": "This hard-to-catch creature emits bubbles when threatened as a diversionary tactic. White bubbles will burst in contact with Aura. Red ones will burst with everything else except Aura.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/bubble_horse.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 110,
+    "number": "598",
+    "name": "Chief of Wolf Pack",
+    "rank": "C-45",
+    "description": "The leader of a wolf pack that attacks travelers.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/chief_of_wolf_pack.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 111,
+    "number": "607",
+    "name": "J10,000",
+    "rank": "H-∞",
+    "description": "10,000  in card form.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/j10_000.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 112,
+    "number": "673",
+    "name": "Hyper Puffball",
+    "rank": "D-80",
+    "description": "This little creature is a fast fellow. They are a really fast, hard-to-catch species.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/hyper_puffball.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 113,
+    "number": "697",
+    "name": "Melanin Lizard",
+    "rank": "E-100",
+    "description": "A very large lizard big enough to eat a cow whole.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/melanin_lizard.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 114,
+    "number": "711",
+    "name": "Radio Rat",
+    "rank": "H-800",
+    "description": "These hard-to-catch creatures use aura to control a suit of armor. As a defensive measure, it uses this armor to mislead a target into thinking the armor is the enemy whilst the true creature can escape.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/radio_rat.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 115,
+    "number": "1217",
+    "name": "Galgaida",
+    "rank": "F-185",
+    "description": "This fish when cooked, tastes delicious.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/galgaida.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 116,
+    "number": "7018",
+    "name": "Chidon",
+    "rank": "C-?",
+    "description": "A fish. Debut in Chapter 172.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/chidon.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 117,
+    "number": "?",
+    "name": "Gold Dust Girl Guard",
+    "rank": "F-?",
+    "description": "The guard is an NPC. He guarded the Gold Dust Girl.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/gold_dust_girl_guard.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 118,
+    "number": "14170",
+    "name": "Gasoline",
+    "rank": "H-∞",
+    "description": "A vial containing gasoline. This flammable substance will catch fire easily.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/gasoline.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 119,
+    "number": "21449",
+    "name": "Rock",
+    "rank": "H-∞",
+    "description": "A simple rock. Quite hard and can be any size.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/rock.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 120,
+    "number": "25008",
+    "name": "Large Rock",
+    "rank": "H-∞",
+    "description": "A large rock.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/large_rock.jpg",
+    "category": "Free Slot Cards"
+  },
+  {
+    "id": 121,
+    "number": "1001",
+    "name": "Peek",
+    "rank": "LR ¦ RS",
+    "description": "View contents of target player's (previously met) free slots.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/peek.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 122,
+    "number": "1002",
+    "name": "Fluoroscopy",
+    "rank": "LR ¦ RS",
+    "description": "View contents of target player's (previously met) designated slots.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fluoroscopy.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 123,
+    "number": "1003",
+    "name": "Defensive Wall",
+    "rank": "SR ¦ DS",
+    "description": "Protects you from an attack spell once.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/defensive_wall.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 124,
+    "number": "1004",
+    "name": "Reflect",
+    "rank": "SR ¦ DS",
+    "description": "Reflects an attack spell from a player (previously met).",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/reflect.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 125,
+    "number": "1005",
+    "name": "Magnetic Force",
+    "rank": "LR ¦ RS",
+    "description": "Allows one person to fly to the location of the target player.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/magnetic_force.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 126,
+    "number": "1006",
+    "name": "Pickpocket",
+    "rank": "SR ¦ AS",
+    "description": "Steals a random card from target player's free pocket.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/pickpocket.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 127,
+    "number": "1007",
+    "name": "Thief",
+    "rank": "SR ¦ AS",
+    "description": "Steals a random card from target player's designated pocket.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/thief.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 128,
+    "number": "1008",
+    "name": "Trade",
+    "rank": "SR ¦ AS",
+    "description": "Swaps a card the caster's owns to a target player's card randomly.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/trade.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 129,
+    "number": "1009",
+    "name": "Return",
+    "rank": "LR ¦ RS",
+    "description": "Allows caster to fly back to a previously visited location.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/return.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 130,
+    "number": "1010",
+    "name": "Mimic",
+    "rank": "SR ¦ RS",
+    "description": "Transform a card into a copy of a target card that the caster already owns (if the card limit was at MAX, the transformation fails and \"Mimic\" disappears).",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/mimic.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 131,
+    "number": "1011",
+    "name": "Clone",
+    "rank": "SR ¦ RS",
+    "description": "Change into one random card from target player's imposed slots (if the opponent has no imposed slot cards or the card limit was at MAX, the transformation fails and \"Clone\" disappears).",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/clone.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 132,
+    "number": "1012",
+    "name": "Relegate",
+    "rank": "SR ¦ RS",
+    "description": "Make the target player fly somewhere on the island.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/relegate.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 133,
+    "number": "1013",
+    "name": "Origin",
+    "rank": "SR ¦ RS",
+    "description": "Make target player fly to the game starting point.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/origin.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 134,
+    "number": "1014",
+    "name": "Leave",
+    "rank": "SR ¦ RS",
+    "description": "Make target player leave the island.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/leave.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 135,
+    "number": "1015",
+    "name": "Clairvoyance",
+    "rank": "LR ¦ RS",
+    "description": "See all card data of the target player.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/clairvoyance.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 136,
+    "number": "1016",
+    "name": "Drift",
+    "rank": "SR ¦ RS",
+    "description": "Go to a random unvisited town. If all towns have been visited, player stays at the same place and the card disappears.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/drift.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 137,
+    "number": "1017",
+    "name": "Collision",
+    "rank": "SR ¦ RS",
+    "description": "Fly to the locations of a random player the caster has not met (if all other players have been met, players stay at the same place and the card disappears).",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/collision.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 138,
+    "number": "1018",
+    "name": "Levy",
+    "rank": "SR ¦ RS",
+    "description": "Take one random card from each player within a 20m radius.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/levy.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 139,
+    "number": "1019",
+    "name": "Drawbridge",
+    "rank": "SR ¦ DS ¦ AA ¦ VS",
+    "description": "Protect once against a short range regular spell from another player.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/drawbridge.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 140,
+    "number": "1020",
+    "name": "Fake",
+    "rank": "SR ¦ RS",
+    "description": "\"Fake\" transforms into one of the cards from No.001 to No.099. The resulting card can be inserted into an imposed slot but does not count towards a complete card set or the card copy limit, nor can it be converted into an object.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fake.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 141,
+    "number": "1021",
+    "name": "Mug",
+    "rank": "SR ¦ AS",
+    "description": "Take one card at will from target player.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/mug.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 142,
+    "number": "1022",
+    "name": "Corruption",
+    "rank": "SR ¦ AS",
+    "description": "Transform one above-B ranked card from target player into a below-D card. The caster can choose the number of the new card. (After the transformation, the card counts towards the card number limit of the new card type. If the limit is already at MAX, or the target player has no above-B cards, the transformation fails and the “Corruption” card disappears). After the transformation, if the card is in an imposed slot with a wrong number, it is automatically destroyed.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/corruption.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 143,
+    "number": "1023",
+    "name": "Compromise",
+    "rank": "SR ¦ AS",
+    "description": "Choose and destroy one above-A ranked card from target player. That player then obtains a card of 3 ranks lower than the destroyed card and of the number of his choosing. If target player has no above-A card, “Compromise” changes into card form again and returns to the caster. (If the designated card of three ranks lower has attained the card copy limit, it cannot be obtained.)",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/compromise.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 144,
+    "number": "1024",
+    "name": "Dispel",
+    "rank": "SR ¦ RS",
+    "description": "Return all cards from target player transformed with “Fake,” “Clone,” or “Mimic” to their original form. Destroy all cards that, as a result, find themselves in the wrong imposed slots. “Fake,” “Copy,” and “Mimic” have no effect on “Dispel.”",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/dispel.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 145,
+    "number": "1025",
+    "name": "Blackout Curtain",
+    "rank": "SR ¦ DS ¦ C",
+    "description": "Use to protect oneself against the effects of \"Peek\" and \"Fluoroscopy\".",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/blackout_curtain.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 146,
+    "number": "1026",
+    "name": "Holy Water",
+    "rank": "SR ¦ DS ¦ C",
+    "description": "Protects the player ten times from attack spells from other players. This card is immune to steal and destruction spells.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/holy_water.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 147,
+    "number": "1027",
+    "name": "Trace",
+    "rank": "SR ¦ AS",
+    "description": "Current location of one target player will be available at all times. (Effect lasts until player leaves the game.)",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/trace.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 148,
+    "number": "1028",
+    "name": "Rock Toss",
+    "rank": "SR ¦ AS",
+    "description": "Destroy one random card in target player's free slots.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/rock_toss.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 149,
+    "number": "1029",
+    "name": "Bullet",
+    "rank": "SR ¦ AS",
+    "description": "Destroy one random card in target player's imposed slots.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/bullet.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 150,
+    "number": "1030",
+    "name": "Guidepost",
+    "rank": "LR ¦ RS",
+    "description": "Give away locations of the chosen number (not available to No. 000).",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/guidepost.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 151,
+    "number": "1031",
+    "name": "Analysis",
+    "rank": "LR ¦ RS",
+    "description": "Show explanation on card of the chosen number (not available to No. 000).",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/analysis.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 152,
+    "number": "1032",
+    "name": "Lottery",
+    "rank": "SR ¦ RS",
+    "description": "Transform into a random item card.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/lottery.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 153,
+    "number": "1033",
+    "name": "Cling",
+    "rank": "SR ¦ AS",
+    "description": "Complete data of one player's restricted slots will be available at all times. (Effect lasts until player leaves the game.)",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/cling.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 154,
+    "number": "1034",
+    "name": "Purify",
+    "rank": "SR ¦ RS",
+    "description": "Dispel effect of transformation spell and return the card to original form. (If, after transformation, the card limit is exceeded, the card changes to item form and cannot be converted again. In the case of a spell card, it disappears unless the spell is used immediately.)",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/purify.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 155,
+    "number": "1035",
+    "name": "Fortress",
+    "rank": "SR ¦ DS ¦ C ¦ AA",
+    "description": "Cards inserted in slots on target Imposed Slot page are permanently protected against stealing and destruction spells as long as they remain in the slots (Free Slot pages cannot be chosen).",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/fortress.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 156,
+    "number": "1036",
+    "name": "Eye of God",
+    "rank": "LR ¦ C",
+    "description": "Caster permanently obtains the effects of \"List\" and \"Analysis\" on all cards from No. 000 to 099. (Effect lasts until target player leaves the game.)",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/eye_of_god.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 157,
+    "number": "1037",
+    "name": "Recycle",
+    "rank": "SR ¦ RS",
+    "description": "Allows an item converted from a card to be changed into card form once more. (Limited to cards of rank below C. If the applicable card limit is already at MAX, “Recycle” disappears without converting the target item.)",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/recycle.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 158,
+    "number": "1038",
+    "name": "List",
+    "rank": "LR ¦ RS",
+    "description": "Reveals the number of people in possession of the target card as well as the total number of copies.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/list.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 159,
+    "number": "1039",
+    "name": "Accompany",
+    "rank": "SR ¦ RS",
+    "description": "Fly the caster and all players within a 20-meter radius of the caster to the location of the target city (limited to cities previously visited) or target player (limited to players previously met inside the game).",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/accompany.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 160,
+    "number": "1040",
+    "name": "Contact",
+    "rank": "LR ¦ RS",
+    "description": "Allows communication through the binders with target player (limited to players previously met inside the game. Maximum duration is 3 minutes; during this period, only the player initiating conversation with “Contact” can cut off communication.)",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/contact.jpg",
+    "category": "40 Spell Cards"
+  },
+  {
+    "id": 161,
+    "number": "-000",
+    "name": "Debug",
+    "rank": "LR ¦ *S",
+    "description": "Allows the caster to forcibly activate any special in-game event.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/debug.jpg",
+    "category": "Rulers-only"
+  },
+  {
+    "id": 162,
+    "number": "-001",
+    "name": "Under Control",
+    "rank": "LR ¦ *S",
+    "description": "Allows the caster to stop an NPC or enemy from taking any further actions.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/under_control.jpg",
+    "category": "Rulers-only"
+  },
+  {
+    "id": 163,
+    "number": "-002",
+    "name": "Reset",
+    "rank": "LR ¦ *S",
+    "description": "Allows the caster to reset all the card data of one target player.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/reset.jpg",
+    "category": "Rulers-only"
+  },
+  {
+    "id": 164,
+    "number": "-003",
+    "name": "Eliminate",
+    "rank": "LR ¦ *S",
+    "description": "Allows the caster to transport any elements that illegally enter Greed Island to a random location on the Azian Continent.",
+    "image": "https://franciscoveloz1.github.io/greed-island-card-api/src/images/eliminate.jpg",
+    "category": "Rulers-only"
+  }
+]

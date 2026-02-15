@@ -1,6 +1,5 @@
 import puppeteer from "puppeteer";
 
-const BASE_URL = "https://localhost:3000/";
 export async function getPageContent(url) {
   const browser = await puppeteer.launch({
     headless: false,
@@ -24,6 +23,8 @@ export async function getPageContent(url) {
     return [...document.querySelectorAll("table.wikitable tbody tr")]
       .map((row, index) => {
         const cells = row.querySelectorAll("td");
+        const BASE_URL =
+          "https://franciscoveloz1.github.io/greed-island-card-api";
 
         return {
           id: index + 1,
@@ -31,7 +32,10 @@ export async function getPageContent(url) {
           name: cells[2]?.innerText.trim(),
           rank: cells[3]?.innerText.trim(),
           description: cells[4]?.innerText.trim(),
-          image: `${BASE_URL}/images/${cells[2]?.innerText.trim()}.jpg`,
+          image: `${BASE_URL}/src/images/${cells[2]?.innerText
+            .trim()
+            .replace(/[^a-z0-9]/gi, "_")
+            .toLowerCase()}.jpg`,
           category:
             row.closest("table")?.querySelector("caption")?.innerText.trim() ||
             "",

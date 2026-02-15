@@ -17,9 +17,9 @@ async function main() {
   console.log(`Saving data to ${OUTPUT_FILE}...`);
   await writeFile(OUTPUT_FILE, JSON.stringify(data, null, 2));
 
-  // const IMAGES_DIR = path.join(__dirname, "./images");
-  // console.log(`Downloading images to ${IMAGES_DIR}...`);
-  // await downloadImages(data, IMAGES_DIR);
+  const IMAGES_DIR = path.join(__dirname, "./images");
+  console.log(`Downloading images to ${IMAGES_DIR}...`);
+  await downloadImages(data, IMAGES_DIR);
 
   console.log("Done!");
 }
