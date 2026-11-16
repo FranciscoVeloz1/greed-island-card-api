@@ -2,7 +2,7 @@
 
 ## Status
 
-- **Stage:** draft
-- **Audited:** 2026-08-23
+- **Stage:** production ready
+- **Audited:** 2026-09-12
 
 Greed Island Card Lists API
